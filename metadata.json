@@ -1,0 +1,6 @@
+{
+  "name": "DakStudio",
+  "description": "A Sony Vegas-style multitrack video editor designed for reaction videos. Features side-by-side PIP layouts, blackouts, audio voice/show separation controls, and an integrated 10-minute fair use timer tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
